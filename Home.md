@@ -1,3 +1,6 @@
+## 📲 App presented by:
+- Diego Norberto Diaz Algarin
+- Samuel Acero García
 ## 📘 Project Summary: Willster – Your Study Buddy App
 
 **Willster** is a mobile application designed to help students enhance their study experience through intelligent tools, gamified quizzes, and personalized content. Built with React Native and powered by Firebase and Google Gemini API, the app offers a streamlined and engaging study assistant for university students.
