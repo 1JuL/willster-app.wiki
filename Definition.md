@@ -123,7 +123,7 @@ https://trello.com/invite/b/680fd943d3b697d9ee433b07/ATTI5852e81d3e019cebdeeb704
 | NFR8 | Offline Mode      | Users can access previously saved content without internet (optional).     |
 
 
-# ⚠️ Constraints (Restricciones)
+# Constraints
 
 | ID   | Constraint Type   | Description                                                                 |
 |------|-------------------|-----------------------------------------------------------------------------|
@@ -134,10 +134,35 @@ https://trello.com/invite/b/680fd943d3b697d9ee433b07/ATTI5852e81d3e019cebdeeb704
 | C5   | Performance        | Image scanning and AI summaries must return results within 5 seconds.       |
 | C6   | Legal              | User data must comply with data protection laws (e.g., GDPR, Habeas Data).  |
 | C7   | Time               | The MVP (Minimum Viable Product) must be completed within the semester.     |
-| C8   | Resource           | The development team is limited to X students working part-time.           |
+| C8   | Resource           | The development team is limited to students working part-time.           |
 | C9   | UI/UX              | The app must use accessible colors and fonts (WCAG 2.1 compliance).         |
 | C10  | Connectivity       | Core features (login, sync, AI) require internet connection.                |
 
+# Assumptions
+
+| ID   | Assumption Type   | Description                                                                 |
+|------|-------------------|-----------------------------------------------------------------------------|
+| A1   | Technical          | Firebase services (Auth, Firestore, Storage) will remain available and stable. |
+| A2   | Technical          | The Gemini API will respond within acceptable time for AI summaries.       |
+| A3   | User Behavior      | Users have basic digital literacy to scan notes, log in, and navigate the app. |
+| A4   | Connectivity       | Users will have internet access when using features that require AI or sync. |
+| A5   | Development        | The development team will follow the planned timeline and deliver the MVP. |
+| A6   | Platform Support   | Expo and React Native will maintain compatibility with Android/iOS versions required. |
+| A7   | Data Input         | Uploaded or scanned notes will be legible enough for OCR and AI processing. |
+| A8   | Academic Context   | The app will be evaluated in a university context and not launched to public stores during this phase. |
+
 # Risks:
+
+| ID   | Risk Description                                      | Probability | Impact | Mitigation Strategy                                                   |
+|------|--------------------------------------------------------|-------------|--------|------------------------------------------------------------------------|
+| R1   | Gemini API rate limits or pricing changes              | Medium      | High   | Monitor Gemini’s usage policies; reduce dependency by limiting API calls to essential actions only. |
+| R2   | Firebase service outage or misconfiguration            | Low         | High   | Implement error handling; consider offline access for critical features. |
+| R3   | Poor OCR results from scanned notes                    | Medium      | Medium | Advise users to scan in good lighting; allow users to edit scanned text. |
+| R4   | Feature creep (too many new features added)            | High        | High   | Define a clear MVP scope; prioritize core features and track changes. |
+| R5   | Team members running out of time                       | Medium      | High   | Plan with realistic timelines; assign tasks weekly and monitor progress. |
+| R6   | Low user participation during testing                  | Medium      | Medium | Invite testers early; use dummy data for simulations if needed.        |
+| R7   | Integration issues between modules (OCR, AI, UI, etc.) | Medium      | High   | Conduct modular testing; ensure clear technical documentation.         |
+| R8   | Changes in professor or evaluator requirements         | Low         | Medium | Document decisions and share progress regularly for early feedback.    |
+
 
 
