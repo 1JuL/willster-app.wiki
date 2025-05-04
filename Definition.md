@@ -3,72 +3,86 @@
 ## Register User:
 
 **Objective:** The client can register their account into the Willster app.
+
 **Success Criteria:** The client account is created successfully in the firestore data base with their email and hashed password.
 
 ## Log In:
 
 **Objective:** The client can enter in their created account with their email and password, in case of entering any incorrect field error messages will show.
+
 **Success Criteria:** The client can access to their account in the Willster with their email and password.
 
 ## Password recovery:
 
 **Objective:** In case the client forgot their password, an email will be send so he can change their password.
-**success Criteria:** The client will successfully change their password and can access the app with their new password.
+
+**Success Criteria:** The client will successfully change their password and can access the app with their new password.
 
 ## Edit Profile:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Notes scanner:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Notes upload:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Summary generation:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Memory Matching:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Thematic hangman:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Hangman hints:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Kahoot style questionnaire:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Answer review:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## Study reminder session:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 ## UI personalization:
 
 **Objective:**
-**success Criteria:**
+
+**Success Criteria:**
 
 # User Stories:
 
