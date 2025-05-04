@@ -164,5 +164,18 @@ https://trello.com/invite/b/680fd943d3b697d9ee433b07/ATTI5852e81d3e019cebdeeb704
 | R7   | Integration issues between modules (OCR, AI, UI, etc.) | Medium      | High   | Conduct modular testing; ensure clear technical documentation.         |
 | R8   | Changes in professor or evaluator requirements         | Low         | Medium | Document decisions and share progress regularly for early feedback.    |
 
+# Project Dependencies
+
+| ID   | Dependency             | Type            | Purpose / Usage                                                  | Notes / Risk if Fails                                         |
+|------|------------------------|------------------|-------------------------------------------------------------------|---------------------------------------------------------------|
+| D1   | Firebase (Auth, Firestore, Storage) | Backend Service   | Handles user authentication, stores data, and manages media.      | Critical service; offline mode partially mitigates failure.  |
+| D2   | Gemini API             | AI API           | Used to generate text summaries and hints from notes.             | Limited by quotas or billing; fallback is manual summarization. |
+| D3   | Expo + React Native    | Framework        | Core platform to build and run the cross-platform mobile app.     | Development blocked if Expo has breaking changes.            |
+| D4   | Expo Camera & Media Library | Library        | Used for scanning and uploading note images.                      | Alternative libraries available if unsupported.              |
+| D5   | React Navigation       | Library          | Manages screen transitions and navigation flow.                   | Easy to replace if versioning causes issues.                 |
+| D6   | Google Fonts / Icons   | Asset Service    | Provides UI consistency and user-friendly design.                 | Not critical; fallback to system fonts.                      |
+| D7   | GitHub + Git           | DevOps Tooling   | Version control and project collaboration.                        | Risk if repos are lost; backups and cloning reduce impact.   |
+| D8   | Team Availability      | Human Resource   | Required for project development, testing, and documentation.     | Team planning helps prevent bottlenecks.                     |
+
 
 
