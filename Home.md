@@ -13,13 +13,12 @@
 - 🌳 **Hangman games**: Play the classic hangman game to reinforce vocabulary and concepts.
 - 🔁 **Answer Review**: Review correct answers and explanations after each quiz session.
 - 🔔 **Study Reminders**: Set custom notifications to stick to your study schedule.
-- 🎨 **UI Personalization**: Customize the app’s appearance to match your preferences.
 
 ### 🔧 Technologies Used:
 - **React Native + Expo**: For cross-platform mobile development.
 - **Firebase**: Authentication, Firestore for real-time data, and storage for images.
 - **Gemini API**: Natural language processing and summarization.
-- **OCR Libraries**: For converting images of notes into text.
+- **OCR API**: For converting images of notes into text.
 
 ### 🧩 Core Goals:
 - Support students with an intelligent and fun study experience.
