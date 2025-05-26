@@ -20,7 +20,7 @@
 
 ## ✔️ Edit Profile:
 
-- **Objective:** Allow the client to update personal information such as name, profile picture, and study preferences.
+- **Objective:** Allow the client to update personal information such as avatar and study preferences.
 
 - **Success Criteria:** Changes made by the client are successfully updated and stored in Firestore, and reflected immediately in the app.
 
@@ -54,12 +54,6 @@
 
 - **Success Criteria:** Words are selected from relevant study topics, and the game logic accurately processes guesses and ends with win/loss feedback.
 
-## ✔️ Hangman hints:
-
-- **Objective:** Help users with difficult hangman words by offering context-based hints from the AI.
-
-- **Success Criteria:** Hints are generated correctly using Gemini API and are relevant to the current word/topic.
-
 ## ✔️ Kahoot style questionnaire: 
 
 - **Objective:** Enable the client to test their knowledge through a timed, multiple-choice quiz format similar to Kahoot.
@@ -68,21 +62,15 @@
 
 ## ✔️ Answer review:
 
-- **Objective:** Allow the client to review their answers from questionnaires or quizzes and get explanations.
+- **Objective:** Allow the client to review their answers from questionnaires or quizzes.
 
-- **Success Criteria:** Each question displays the selected answer, correct answer, and optionally, an AI-generated explanation when available.
+- **Success Criteria:** Each question displays the selected answer and correct answer.
 
 ## ✔️ Study reminder session:
 
 - **Objective:** Notify clients about upcoming study sessions, exams, or pending tasks.
 
 - **Success Criteria:** Notifications are sent on time via Firebase Cloud Messaging, and are based on the client’s schedule/preferences.
-
-## ✔️ UI personalization:
-
-- **Objective:** Enable the client to customize the look and feel of the app (themes and font size).
-
-- **Success Criteria:** UI preferences are saved and applied instantly across the app and persist across sessions.
 
 # User Stories:
 
@@ -105,8 +93,6 @@ https://trello.com/invite/b/680fd943d3b697d9ee433b07/ATTI5852e81d3e019cebdeeb704
 | FR9  | Kahoot-style Quiz               | Users can complete quizzes and get instant feedback.                       |
 | FR10 | Answer Review                   | Users can review their quiz answers with correct/incorrect feedback.       |
 | FR11 | Study Session Reminder          | The app sends reminders for scheduled study sessions.                      |
-| FR12 | UI Personalization              | Users can customize themes, fonts, and layout preferences.                 |
-
 ---
 
 ## 🛠️ Non-Functional Requirements
@@ -120,7 +106,6 @@ https://trello.com/invite/b/680fd943d3b697d9ee433b07/ATTI5852e81d3e019cebdeeb704
 | NFR5 | Compatibility     | Runs on Android 10+ and iOS 13+ devices.                                   |
 | NFR6 | Maintainability   | Clean architecture and comments enable easy updates and fixes.             |
 | NFR7 | Localization      | The app supports English and Spanish.                                      |
-| NFR8 | Offline Mode      | Users can access previously saved content without internet (optional).     |
 
 
 # Constraints
