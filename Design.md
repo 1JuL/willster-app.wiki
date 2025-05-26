@@ -9,3 +9,4 @@ Reusable Components: Note cards, input modals, action buttons, and expandable li
 Responsiveness: Layout optimized for various screen sizes on both iOS and Android devices.
 
 Explore the full prototype here:
+https://www.figma.com/design/0J8Fr1SdDMLkhp6e39rAR5/Willster-App?node-id=0-1&t=VTrxTXZ0F7CmKwA1-1 
